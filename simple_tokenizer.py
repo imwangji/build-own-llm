@@ -1,5 +1,4 @@
 import re
-
 class SimpleTokenizerV2:
     def __init__(self, vocab):
         self.str_to_int = vocab
